@@ -43,6 +43,6 @@ jobs:
         uses: aws-actions/amazon-ecs-deploy-task-definition@v2
         with:
           task-definition: ${{ steps.task-def.outputs.task-definition }}
-          service: s3-uploader-service
+          service: s3-uploader-task-service-4fgqbdb8
           cluster: s3-uploader-cluster
           wait-for-service-stability: true
